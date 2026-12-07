@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "giftbot",
+  "version": "${version}",
+  "name": "GiftBot",
+  "description": "Gdy na bossbarze pojawi sie /gift: wpisuje /gift, klika skrzynke, odbiera czek, przenosi na slot 1 i klika PPM.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.giftbot.GiftBotMod"] },
+  "mixins": ["giftbot.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

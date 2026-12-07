@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.giftbot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BossBarHudAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
